@@ -1,0 +1,21 @@
+<?xml version="1.0"?> <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel> <created_at>2025-11-13 18:00</created_at>
+<title>Google Shopping</title>
+<link>https://www.333obra.com.br/</link>
+<description>Google Shopping</description>
+
+<item>
+<g:id><![CDATA[992]]></g:id>
+<g:region_id>100005</g:region_id>
+<g:availability><![CDATA[out_of_stock]]></g:availability>
+</item>
+<item>
+<g:id><![CDATA[993]]></g:id>
+<g:region_id>100005</g:region_id>
+<g:availability><![CDATA[out_of_stock]]></g:availability>
+</item>
+<item>
+<g:id><![CDATA[97193]]></g:id>
+<g:region_id>100005</g:region_id>
+<g:availability><![CDATA[in_stock]]></g:availability>
+</item>
+</channel> </rss>
